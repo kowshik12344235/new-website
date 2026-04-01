@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dress Shop</title>
+</head>
+<body>
+
+<h2>Dress Shop Sales</h2>
+
+<input id="cost" placeholder="Cost Price">
+<input id="sell" placeholder="Selling Price">
+<input id="qty" placeholder="Quantity">
+
+<button onclick="calc()">Calculate Profit</button>
+
+<p id="result"></p>
+
+<script>
+function calc() {
+  let c = +cost.value;
+  let s = +sell.value;
+  let q = +qty.value;
+
+  let profit = (s - c) * q;
+  result.innerText = "Profit: " + profit;
+}
+</script>
+
+</body>
+</html>
